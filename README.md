@@ -1,11 +1,11 @@
-# Ex.No.3 – Scenario-Based Report Development Utilizing Diverse Prompting Techniques
+# EX.NO.3 – SCENARIO-BASED REPORT DEVELOPMENT UTILIZING DIVERSE PROMPTING TECHNIQUES
 
 **DATE:** `DD-MM-YYYY`
 **REGISTER NUMBER:** `Your Register Number`
 
 ---
 
-## Aim
+# AIM
 To write prompts for the following prompt types and evaluate them using one evaluation method (a rubric-based scoring method):
 
 1. Straightforward Prompts
@@ -15,7 +15,7 @@ To write prompts for the following prompt types and evaluate them using one eval
 
 ---
 
-## Explanation
+# EXPLANATION
 
 **Use case (Unit 5):** *Sustainable Transportation – Electric Vehicles (EVs) and Climate Change*
 Replace this with your own Unit 5 use case if your syllabus specifies a different one; the prompt types stay the same.
@@ -40,7 +40,7 @@ Replace this with your own Unit 5 use case if your syllabus specifies a differen
 
 ---
 
-## Procedure
+# PROCEDURE
 
 1. Select the use case (EVs and climate change).
 2. Write one or more prompts for each prompt type.
@@ -51,7 +51,7 @@ Replace this with your own Unit 5 use case if your syllabus specifies a differen
 
 ---
 
-### 1. Straightforward Prompts
+## 1. STRAIGHTFORWARD PROMPTS
 
 **Prompt 1**
 ```text
@@ -71,7 +71,7 @@ List three advantages of electric vehicles.
 
 ---
 
-### 2. Tabular Format Prompting
+## 2. TABULAR FORMAT PROMPTING
 
 **Prompt 1**
 ```text
@@ -104,7 +104,7 @@ Provide a table listing five programming languages, their paradigms, and one use
 
 ---
 
-### 3. Preceding Question Prompting
+## 3. PRECEDING QUESTION PROMPTING
 
 **Prompt 1**
 ```text
@@ -122,7 +122,7 @@ How do vaccines work? Describe the process of immunization in simple terms.
 
 ---
 
-### 4. Missing Word Prompting
+## 4. MISSING WORD PROMPTING
 
 **Prompt 1**
 ```text
@@ -144,7 +144,7 @@ Electric vehicles reduce ____ emissions because they have no ____ pipe.
 
 ---
 
-## Evaluation (Rubric Scoring, out of 5)
+# EVALUATION (RUBRIC SCORING, OUT OF 5)
 
 | Prompt Type | Accuracy | Clarity | Format Adherence | Completeness | Total (/20) |
 |---|:---:|:---:|:---:|:---:|:---:|
@@ -163,7 +163,7 @@ Electric vehicles reduce ____ emissions because they have no ____ pipe.
 
 ---
 
-## Report Generated for the Use Case (Using the Prompt Types)
+# REPORT GENERATED FOR THE USE CASE (USING THE PROMPT TYPES)
 
 **Title: Electric Vehicles as a Solution to Climate Change**
 
@@ -184,10 +184,10 @@ Electric vehicles reduce ____ emissions because they have no ____ pipe.
 
 ---
 
-## Conclusion
+# CONCLUSION
 Each prompt type suits a different need. Straightforward prompts work best for quick definitions and lists, tabular prompts for comparisons, preceding question prompts for explanations that need reasoning, and missing word prompts for short factual completion. Combining them produced a complete, well-structured report on the chosen use case.
 
-## Result
+# RESULT
 The various types of prompts were executed successfully and the report was generated.
 
 Thus the prompts were executed successfully.
